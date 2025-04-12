@@ -1,0 +1,4 @@
+What is Plus: Use of More in mathematics adds any number to any number being a basic addition.
+What is Minus: Use of Minus in mathematics subtracts any number from any number and makes a subtraction
+What is Times: Use of times in mathematics is not very complicated, it multiplies how many times (the second number). The answer would be to repeat the addition by the second number with the main number, the primary number.
+What is Divided: The use of dividing is like dividing a cake, division is a mathematical operation that divides a number (the dividend) into equal parts by another number (the divisor)12345. The result of the division is called the quotient, and what is left of the division is called the remainder.
